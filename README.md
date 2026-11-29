@@ -248,12 +248,12 @@ const isaac = {
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--11--28--225537-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-11-28-225537" />
-<img src="https://img.shields.io/badge/archived_days-96-0D1117?style=for-the-badge&labelColor=0D1117" alt="96 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--11--29--035506-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-11-29-035506" />
+<img src="https://img.shields.io/badge/archived_days-97-0D1117?style=for-the-badge&labelColor=0D1117" alt="97 archived days" />
 
-**Artificial intelligence and the impending crisis of global cryptography - www.lvivherald.com**
+**Coding with AI, minus the hefty bill - The New Indian Express**
 
-<sub><a href="digests/2026-11-28-225537.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-11-29-035506.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
