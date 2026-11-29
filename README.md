@@ -248,12 +248,12 @@ const isaac = {
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--11--29--143012-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-11-29-143012" />
+<img src="https://img.shields.io/badge/latest_digest-2026--11--29--231836-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-11-29-231836" />
 <img src="https://img.shields.io/badge/archived_days-97-0D1117?style=for-the-badge&labelColor=0D1117" alt="97 archived days" />
 
-**SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry - EU Today**
+**Software Developer Study Reveals Generative AI Opportunities and Pitfalls Across Teams - Bioengineer.org**
 
-<sub><a href="digests/2026-11-29-143012.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-11-29-231836.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
