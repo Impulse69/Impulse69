@@ -248,12 +248,12 @@ const isaac = {
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--04--091641-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-04-091641" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--04--195235-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-04-195235" />
 <img src="https://img.shields.io/badge/archived_days-102-0D1117?style=for-the-badge&labelColor=0D1117" alt="102 archived days" />
 
-**Associate professor: Artificial intelligence agents opening the door to self-improving systems - Auburn Uni…**
+**15 Technology Consulting Firms to Know - Built In**
 
-<sub><a href="digests/2026-12-04-091641.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-04-195235.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
