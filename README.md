@@ -248,12 +248,12 @@ const isaac = {
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--04--195235-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-04-195235" />
-<img src="https://img.shields.io/badge/archived_days-102-0D1117?style=for-the-badge&labelColor=0D1117" alt="102 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--05--044152-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-05-044152" />
+<img src="https://img.shields.io/badge/archived_days-103-0D1117?style=for-the-badge&labelColor=0D1117" alt="103 archived days" />
 
-**15 Technology Consulting Firms to Know - Built In**
+**Anthropic Report Details AI Misuse Cases That Could Support Biological Weapons Development - Communications…**
 
-<sub><a href="digests/2026-12-04-195235.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-05-044152.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
