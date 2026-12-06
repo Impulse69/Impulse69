@@ -25,12 +25,12 @@ I'm a software developer in Accra, Ghana and the Founder & CEO of [IJW Labs](htt
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--06--143937-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-06-143937" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--06--233737-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-06-233737" />
 <img src="https://img.shields.io/badge/archived_days-104-0D1117?style=for-the-badge&labelColor=0D1117" alt="104 archived days" />
 
-**AI is changing engineering’s grunt work. Could that help solve its skills shortage? - CNBC**
+**UK risks falling behind in global AI race if development slows: Business secretary - Anadolu Ajansı**
 
-<sub><a href="digests/2026-12-06-143937.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-06-233737.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
