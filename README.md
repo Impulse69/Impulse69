@@ -4,12 +4,6 @@ I'm a software developer in Accra, Ghana and the Founder & CEO of [IJW Labs](htt
 
 [Portfolio](https://asamoahisaac.netlify.app/) · [IJW Labs](https://ijwlabs.com/) · [Repositories](https://github.com/Impulse69?tab=repositories)
 
-## Selected projects
-
-- [Bakery POS](https://github.com/Impulse69/bakery) handles checkout, inventory, and production in one system.
-- [ScoutingReport Africa](https://github.com/Impulse69/scoutingreport-africa) lets football scouts publish player reports and readers browse player profiles.
-- [RentFlow](https://github.com/Impulse69/Rentflow-app) manages rental inventory and invoicing offline.
-
 **Tools I work with:** Laravel, TypeScript, Python, Electron, PostgreSQL
 
 <details>
