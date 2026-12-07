@@ -25,12 +25,12 @@ I'm a software developer in Accra, Ghana and the Founder & CEO of [IJW Labs](htt
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--07--043450-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-07-043450" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--07--172909-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-07-172909" />
 <img src="https://img.shields.io/badge/archived_days-105-0D1117?style=for-the-badge&labelColor=0D1117" alt="105 archived days" />
 
-**Liu Cixin on AI: Why Does Human-Created Artificial Intelligence Increasingly Resemble "Alien Civilization"?…**
+**Foundation first: an agentic approach to foundation model development - Amazon Web Services (AWS)**
 
-<sub><a href="digests/2026-12-07-043450.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-07-172909.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
