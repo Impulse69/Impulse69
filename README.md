@@ -3,8 +3,8 @@
 # Isaac Asamoah
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1400&amp;color=5EEAD4&amp;center=true&amp;vCenter=true&amp;width=470&amp;height=48&amp;lines=Full-Stack+Developer;Web+Apps+%C2%B7+APIs+%C2%B7+Automation" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1400&amp;color=087F75&amp;center=true&amp;vCenter=true&amp;width=470&amp;height=48&amp;lines=Full-Stack+Developer;Web+Apps+%C2%B7+APIs+%C2%B7+Automation" alt="Full-Stack Developer. Web apps, APIs and automation." width="470" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1400&amp;color=FF5A47&amp;center=true&amp;vCenter=true&amp;width=470&amp;height=48&amp;lines=Full-Stack+Developer;Web+Apps+%C2%B7+APIs+%C2%B7+Automation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1400&amp;color=C52A1C&amp;center=true&amp;vCenter=true&amp;width=470&amp;height=48&amp;lines=Full-Stack+Developer;Web+Apps+%C2%B7+APIs+%C2%B7+Automation" alt="Full-Stack Developer. Web apps, APIs and automation." width="470" />
 </picture>
 
 **Founder &amp; CEO of [IJW Labs](https://ijwlabs.com/)** · Accra, Ghana
@@ -90,7 +90,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Impulse69&amp;label=Profile+views&amp;color=087f75&amp;style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Impulse69&amp;label=Profile+views&amp;color=c52a1c&amp;style=flat-square" alt="Profile views" />
 </p>
 
 <details>
@@ -125,5 +125,5 @@
 </details>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=087F75&amp;height=55&amp;section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=C52A1C&amp;height=55&amp;section=footer" alt="" width="100%" />
 </p>
