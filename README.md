@@ -20,6 +20,13 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40" />
 </p>
 
+## Credentials
+
+- [**AWS Certified Cloud Practitioner**](https://www.credly.com/badges/109f7ba8-84cb-47c0-9972-58827cd9e535/public_url) · AWS certification · Valid through October 2029
+- [**AWS re/Start Graduate**](https://www.credly.com/badges/155f1155-92c7-431a-9656-2234baac466e/public_url) · AWS programme graduate · October 2026
+- [**Google AI**](https://coursera.org/verify/professional-cert/9T3SH4VIM10Q) · Google Professional Certificate · June 2026
+- [**Google Prompting Essentials**](https://coursera.org/verify/specialization/4IQTFLK0ME7S) · Google Specialization · May 2026
+
 ## GitHub stats
 
 <div align="center">
