@@ -1,8 +1,11 @@
 <div align="center">
 
-# Hey, I'm Isaac Asamoah
+# Isaac Asamoah
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=23&amp;pause=1300&amp;color=8957E5&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=50&amp;lines=Software+Developer;Web+Platforms+%C2%B7+Desktop+Apps;Business+Automation" alt="Software developer working on web platforms, desktop apps and business automation" width="440" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1400&amp;color=5EEAD4&amp;center=true&amp;vCenter=true&amp;width=470&amp;height=48&amp;lines=Full-Stack+Developer;Web+Apps+%C2%B7+APIs+%C2%B7+Automation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1400&amp;color=087F75&amp;center=true&amp;vCenter=true&amp;width=470&amp;height=48&amp;lines=Full-Stack+Developer;Web+Apps+%C2%B7+APIs+%C2%B7+Automation" alt="Full-Stack Developer. Web apps, APIs and automation." width="470" />
+</picture>
 
 **Founder &amp; CEO of [IJW Labs](https://ijwlabs.com/)** · Accra, Ghana
 
@@ -16,16 +19,37 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/electron/electron-original.svg" title="Electron" alt="Electron" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" title="MySQL" alt="MySQL" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40" />
 </p>
 
 ## Credentials
 
-- [**AWS Certified Cloud Practitioner**](https://www.credly.com/badges/109f7ba8-84cb-47c0-9972-58827cd9e535/public_url) · AWS certification · Valid through October 2029
-- [**AWS re/Start Graduate**](https://www.credly.com/badges/155f1155-92c7-431a-9656-2234baac466e/public_url) · AWS programme graduate · October 2026
-- [**Google AI**](https://coursera.org/verify/professional-cert/9T3SH4VIM10Q) · Google Professional Certificate · June 2026
-- [**Google Prompting Essentials**](https://coursera.org/verify/specialization/4IQTFLK0ME7S) · Google Specialization · May 2026
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://www.credly.com/badges/109f7ba8-84cb-47c0-9972-58827cd9e535/public_url"><img src="https://asamoahisaac.netlify.app/images/credentials/aws-cloud-practitioner.png" width="128" alt="" /><br /><strong>AWS Certified Cloud Practitioner</strong></a><br />
+      <sub>AWS certification · Valid through October 2029</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://www.credly.com/badges/155f1155-92c7-431a-9656-2234baac466e/public_url"><img src="https://asamoahisaac.netlify.app/images/credentials/aws-restart-graduate.png" width="128" alt="" /><br /><strong>AWS re/Start Graduate</strong></a><br />
+      <sub>AWS programme completion · October 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://coursera.org/verify/professional-cert/9T3SH4VIM10Q"><img src="https://asamoahisaac.netlify.app/images/credentials/google-ai.webp" width="232" alt="" /><br /><strong>Google AI</strong></a><br />
+      <sub>Professional Certificate · June 2026</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://coursera.org/verify/specialization/4IQTFLK0ME7S"><img src="https://asamoahisaac.netlify.app/images/credentials/google-prompting-essentials.webp" width="232" alt="" /><br /><strong>Google Prompting Essentials</strong></a><br />
+      <sub>Specialization · May 2026</sub>
+    </td>
+  </tr>
+</table>
+</div>
 
 ## GitHub stats
 
@@ -66,7 +90,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Impulse69&amp;label=Profile+views&amp;color=8250df&amp;style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Impulse69&amp;label=Profile+views&amp;color=087f75&amp;style=flat-square" alt="Profile views" />
 </p>
 
 <details>
@@ -101,5 +125,5 @@
 </details>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=8957E5&amp;height=55&amp;section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=087F75&amp;height=55&amp;section=footer" alt="" width="100%" />
 </p>
