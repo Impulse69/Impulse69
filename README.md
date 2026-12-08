@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--08--054628-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-08-054628" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--08--223630-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-08-223630" />
 <img src="https://img.shields.io/badge/archived_days-106-0D1117?style=for-the-badge&labelColor=0D1117" alt="106 archived days" />
 
-**Digital Assets Thoughts Of The Week: Where Artificial Intelligence Heads In 2027 - Crowdfund Insider**
+**How CentralSquare builds and tests software with AI-driven development - Amazon Web Services (AWS)**
 
-<sub><a href="digests/2026-12-08-054628.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-08-223630.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
