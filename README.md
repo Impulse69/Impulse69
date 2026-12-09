@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--08--223630-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-08-223630" />
-<img src="https://img.shields.io/badge/archived_days-106-0D1117?style=for-the-badge&labelColor=0D1117" alt="106 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--09--075316-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-09-075316" />
+<img src="https://img.shields.io/badge/archived_days-107-0D1117?style=for-the-badge&labelColor=0D1117" alt="107 archived days" />
 
-**How CentralSquare builds and tests software with AI-driven development - Amazon Web Services (AWS)**
+**In the News: Manjeet Rege on AI as a Holiday Shopping Tool - Newsroom · University of St. Thomas**
 
-<sub><a href="digests/2026-12-08-223630.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-09-075316.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
