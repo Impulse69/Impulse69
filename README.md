@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--10--211652-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-10-211652" />
-<img src="https://img.shields.io/badge/archived_days-108-0D1117?style=for-the-badge&labelColor=0D1117" alt="108 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--11--121727-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-11-121727" />
+<img src="https://img.shields.io/badge/archived_days-109-0D1117?style=for-the-badge&labelColor=0D1117" alt="109 archived days" />
 
-**AI-Powered Software Development: New Security Risks and How to Mitigate Them - Telefónica**
+**Forward-deployed engineers: The six-figure AI job companies can’t fill - CNBC**
 
-<sub><a href="digests/2026-12-10-211652.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-11-121727.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
