@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--11--121727-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-11-121727" />
-<img src="https://img.shields.io/badge/archived_days-109-0D1117?style=for-the-badge&labelColor=0D1117" alt="109 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--12--085616-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-12-085616" />
+<img src="https://img.shields.io/badge/archived_days-110-0D1117?style=for-the-badge&labelColor=0D1117" alt="110 archived days" />
 
-**Forward-deployed engineers: The six-figure AI job companies can’t fill - CNBC**
+**What Can You Do with an Artificial Intelligence Degree? Career Opportunities Beyond the Hype - Keiser Unive…**
 
-<sub><a href="digests/2026-12-11-121727.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-12-085616.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
