@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--14--105823-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-14-105823" />
-<img src="https://img.shields.io/badge/archived_days-112-0D1117?style=for-the-badge&labelColor=0D1117" alt="112 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--15--085419-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-15-085419" />
+<img src="https://img.shields.io/badge/archived_days-113-0D1117?style=for-the-badge&labelColor=0D1117" alt="113 archived days" />
 
-**AI is shifting the software development bottleneck from coding to accountability: JetBrains - Gulf Business**
+**Folding artificial intelligence into the world of creativity at the University of Houston - EurekAlert!**
 
-<sub><a href="digests/2026-12-14-105823.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-15-085419.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
