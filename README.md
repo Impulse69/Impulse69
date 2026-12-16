@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--16--051143-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-16-051143" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--16--161653-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-16-161653" />
 <img src="https://img.shields.io/badge/archived_days-114-0D1117?style=for-the-badge&labelColor=0D1117" alt="114 archived days" />
 
-**Artificial intelligence shifts college computer science options - VTDigger**
+**Creating Tailored Healthcare Solutions Across Disciplines - University of Pittsburgh**
 
-<sub><a href="digests/2026-12-16-051143.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-16-161653.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
