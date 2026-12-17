@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--16--233212-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-16-233212" />
-<img src="https://img.shields.io/badge/archived_days-114-0D1117?style=for-the-badge&labelColor=0D1117" alt="114 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--17--032935-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-17-032935" />
+<img src="https://img.shields.io/badge/archived_days-115-0D1117?style=for-the-badge&labelColor=0D1117" alt="115 archived days" />
 
-**More AI agents than employees? Anthropic says artificial intelligence is outnumbering human employees by 8…**
+**Beyond The AI Hype In The Workplace – Analysis - Eurasia Review**
 
-<sub><a href="digests/2026-12-16-233212.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-17-032935.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
