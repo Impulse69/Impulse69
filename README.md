@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--17--115305-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-17-115305" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--17--212830-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-17-212830" />
 <img src="https://img.shields.io/badge/archived_days-115-0D1117?style=for-the-badge&labelColor=0D1117" alt="115 archived days" />
 
-**ASU grad puts artificial intelligence in motion - ASU News**
+**Empire State Development Announces San Francisco-Based AI Accounting Software Company Campfire Will Expand…**
 
-<sub><a href="digests/2026-12-17-115305.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-17-212830.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
