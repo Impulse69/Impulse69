@@ -30,21 +30,21 @@
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://www.credly.com/badges/109f7ba8-84cb-47c0-9972-58827cd9e535/public_url"><img src="https://asamoahisaac.netlify.app/images/credentials/aws-cloud-practitioner.png" width="128" alt="" /><br /><strong>AWS Certified Cloud Practitioner</strong></a><br />
+      <a href="https://www.credly.com/badges/109f7ba8-84cb-47c0-9972-58827cd9e535/public_url"><img src="https://isaacasamoah.com/images/credentials/aws-cloud-practitioner.png" width="128" alt="" /><br /><strong>AWS Certified Cloud Practitioner</strong></a><br />
       <sub>AWS certification · Valid through October 2029</sub>
     </td>
     <td align="center" valign="top" width="50%">
-      <a href="https://www.credly.com/badges/155f1155-92c7-431a-9656-2234baac466e/public_url"><img src="https://asamoahisaac.netlify.app/images/credentials/aws-restart-graduate.png" width="128" alt="" /><br /><strong>AWS re/Start Graduate</strong></a><br />
+      <a href="https://www.credly.com/badges/155f1155-92c7-431a-9656-2234baac466e/public_url"><img src="https://isaacasamoah.com/images/credentials/aws-restart-graduate.png" width="128" alt="" /><br /><strong>AWS re/Start Graduate</strong></a><br />
       <sub>AWS programme completion · October 2026</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://coursera.org/verify/professional-cert/9T3SH4VIM10Q"><img src="https://asamoahisaac.netlify.app/images/credentials/google-ai.webp" width="232" alt="" /><br /><strong>Google AI</strong></a><br />
+      <a href="https://coursera.org/verify/professional-cert/9T3SH4VIM10Q"><img src="https://isaacasamoah.com/images/credentials/google-ai.webp" width="232" alt="" /><br /><strong>Google AI</strong></a><br />
       <sub>Professional Certificate · June 2026</sub>
     </td>
     <td align="center" valign="top" width="50%">
-      <a href="https://coursera.org/verify/specialization/4IQTFLK0ME7S"><img src="https://asamoahisaac.netlify.app/images/credentials/google-prompting-essentials.webp" width="232" alt="" /><br /><strong>Google Prompting Essentials</strong></a><br />
+      <a href="https://coursera.org/verify/specialization/4IQTFLK0ME7S"><img src="https://isaacasamoah.com/images/credentials/google-prompting-essentials.webp" width="232" alt="" /><br /><strong>Google Prompting Essentials</strong></a><br />
       <sub>Specialization · May 2026</sub>
     </td>
   </tr>
@@ -84,7 +84,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/isaac-asamoah-aba780440/">LinkedIn</a> ·
-  <a href="https://asamoahisaac.netlify.app/">Portfolio</a> ·
+  <a href="https://isaacasamoah.com/">Portfolio</a> ·
   <a href="https://ijwlabs.com/">IJW Labs</a> ·
   <a href="mailto:ijwlabs2026@gmail.com">Email</a>
 </p>
