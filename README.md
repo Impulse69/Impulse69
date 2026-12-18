@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--17--212830-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-17-212830" />
-<img src="https://img.shields.io/badge/archived_days-115-0D1117?style=for-the-badge&labelColor=0D1117" alt="115 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--18--024053-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-18-024053" />
+<img src="https://img.shields.io/badge/archived_days-116-0D1117?style=for-the-badge&labelColor=0D1117" alt="116 archived days" />
 
-**Empire State Development Announces San Francisco-Based AI Accounting Software Company Campfire Will Expand…**
+**The First Time Software Engineering Might Shrink - Communications of the ACM -**
 
-<sub><a href="digests/2026-12-17-212830.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-18-024053.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
