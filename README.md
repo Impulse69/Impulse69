@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--18--211722-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-18-211722" />
-<img src="https://img.shields.io/badge/archived_days-116-0D1117?style=for-the-badge&labelColor=0D1117" alt="116 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--19--023538-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-19-023538" />
+<img src="https://img.shields.io/badge/archived_days-117-0D1117?style=for-the-badge&labelColor=0D1117" alt="117 archived days" />
 
-**From developer to AI engineer: what makes AI engineering different? - BCS, The Chartered Institute for IT**
+**AI and tech are changing how space missions operate - World Economic Forum**
 
-<sub><a href="digests/2026-12-18-211722.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-19-023538.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
