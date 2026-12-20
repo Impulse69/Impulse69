@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--20--161754-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-20-161754" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--20--204209-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-20-204209" />
 <img src="https://img.shields.io/badge/archived_days-118-0D1117?style=for-the-badge&labelColor=0D1117" alt="118 archived days" />
 
-**Google engineer second in days to resign with dire warning about the dangers of AI - New York Post**
+**Google Gemini explained: New features, pricing and how to use it - Latest news from Azerbaijan**
 
-<sub><a href="digests/2026-12-20-161754.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-20-204209.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
