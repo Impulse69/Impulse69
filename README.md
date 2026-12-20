@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--20--110523-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-20-110523" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--20--161754-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-20-161754" />
 <img src="https://img.shields.io/badge/archived_days-118-0D1117?style=for-the-badge&labelColor=0D1117" alt="118 archived days" />
 
-**AI Can Code, But Who Takes the Blame When It Breaks? Anthropic Engineer Warns Against Unchecked AI Coding -…**
+**Google engineer second in days to resign with dire warning about the dangers of AI - New York Post**
 
-<sub><a href="digests/2026-12-20-110523.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-20-161754.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
