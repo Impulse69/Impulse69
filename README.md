@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--20--204209-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-20-204209" />
-<img src="https://img.shields.io/badge/archived_days-118-0D1117?style=for-the-badge&labelColor=0D1117" alt="118 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--21--023557-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-21-023557" />
+<img src="https://img.shields.io/badge/archived_days-119-0D1117?style=for-the-badge&labelColor=0D1117" alt="119 archived days" />
 
-**Google Gemini explained: New features, pricing and how to use it - Latest news from Azerbaijan**
+**Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them - NPR**
 
-<sub><a href="digests/2026-12-20-204209.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-21-023557.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
