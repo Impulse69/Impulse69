@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--21--132858-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-21-132858" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--21--234700-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-21-234700" />
 <img src="https://img.shields.io/badge/archived_days-119-0D1117?style=for-the-badge&labelColor=0D1117" alt="119 archived days" />
 
-**VIEWPOINT: To Contain AI Agents, Look To Biotechnology World - National Defense Magazine**
+**Introducing EFAv5: Nearly a decade of engineering on AWS Nitro - Amazon Web Services**
 
-<sub><a href="digests/2026-12-21-132858.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-21-234700.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
