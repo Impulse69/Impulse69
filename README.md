@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--22--125617-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-22-125617" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--22--222438-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-22-222438" />
 <img src="https://img.shields.io/badge/archived_days-120-0D1117?style=for-the-badge&labelColor=0D1117" alt="120 archived days" />
 
-**Top 10 software development stories of 2026 - Computer Weekly**
+**UAH Launches Quantum And Artificial Intelligence Hub To Advance Research And Innovation - Huntsville Busine…**
 
-<sub><a href="digests/2026-12-22-125617.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-22-222438.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
