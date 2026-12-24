@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--23--220756-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-23-220756" />
-<img src="https://img.shields.io/badge/archived_days-121-0D1117?style=for-the-badge&labelColor=0D1117" alt="121 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--24--034029-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-24-034029" />
+<img src="https://img.shields.io/badge/archived_days-122-0D1117?style=for-the-badge&labelColor=0D1117" alt="122 archived days" />
 
-**Samuel Madden named head of the Department of Electrical Engineering and Computer Science - MIT News**
+**AI: 'The most impactful technological development of our time' - cnhinews.com**
 
-<sub><a href="digests/2026-12-23-220756.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-24-034029.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
