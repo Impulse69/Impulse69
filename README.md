@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--24--220952-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-24-220952" />
-<img src="https://img.shields.io/badge/archived_days-122-0D1117?style=for-the-badge&labelColor=0D1117" alt="122 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--25--032021-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-25-032021" />
+<img src="https://img.shields.io/badge/archived_days-123-0D1117?style=for-the-badge&labelColor=0D1117" alt="123 archived days" />
 
-**Pasadena’s Caltech Awarded $1.125 Million to Build a “Virtual Embryo” Using Artificial Intelligence - Pasad…**
+**AI: 'The most impactful technological development of our time' - Cleburne Times-Review**
 
-<sub><a href="digests/2026-12-24-220952.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-25-032021.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
