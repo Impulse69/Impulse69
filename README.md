@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--25--220938-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-25-220938" />
-<img src="https://img.shields.io/badge/archived_days-123-0D1117?style=for-the-badge&labelColor=0D1117" alt="123 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--26--031921-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-26-031921" />
+<img src="https://img.shields.io/badge/archived_days-124-0D1117?style=for-the-badge&labelColor=0D1117" alt="124 archived days" />
 
-**AI: 'Most impactful technological development' - Enidnews.com**
+**AI Q&A Part 1: Artificial intelligence history, definitions and uses - thedailystar.com**
 
-<sub><a href="digests/2026-12-25-220938.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-26-031921.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
