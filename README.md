@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--28--031359-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-28-031359" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--28--144656-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-28-144656" />
 <img src="https://img.shields.io/badge/archived_days-126-0D1117?style=for-the-badge&labelColor=0D1117" alt="126 archived days" />
 
-**CyEile Technologies Widens Its Integrated IT and Cybersecurity · The Business Guardian - newspaper - Magzter**
+**Sanchit Singhal: Engineering the future of sovereign intelligence - Forbes India**
 
-<sub><a href="digests/2026-12-28-031359.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-28-144656.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
