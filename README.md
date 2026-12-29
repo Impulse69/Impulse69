@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--29--135453-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-29-135453" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--29--224926-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-29-224926" />
 <img src="https://img.shields.io/badge/archived_days-127-0D1117?style=for-the-badge&labelColor=0D1117" alt="127 archived days" />
 
-**Why innovation will shape China’s bright artificial intelligence future in a global tech race - Global Times**
+**Reuse Layer: What compounds when AI engineers leave the room - Amazon Web Services**
 
-<sub><a href="digests/2026-12-29-135453.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-29-224926.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
