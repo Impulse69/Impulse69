@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--31--035045-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-31-035045" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--31--132624-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-31-132624" />
 <img src="https://img.shields.io/badge/archived_days-129-0D1117?style=for-the-badge&labelColor=0D1117" alt="129 archived days" />
 
-**Cross County farmers use AI to develop app for monitoring daily operations - The Arkansas Democrat-Gazette**
+**How Artificial Intelligence Changes the Work of Software Engineers - infoq.com**
 
-<sub><a href="digests/2026-12-31-035045.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-31-132624.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
