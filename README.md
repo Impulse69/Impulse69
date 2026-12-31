@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--30--225524-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-30-225524" />
-<img src="https://img.shields.io/badge/archived_days-128-0D1117?style=for-the-badge&labelColor=0D1117" alt="128 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2026--12--31--035045-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-31-035045" />
+<img src="https://img.shields.io/badge/archived_days-129-0D1117?style=for-the-badge&labelColor=0D1117" alt="129 archived days" />
 
-**Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules - 6abc Philadelphia**
+**Cross County farmers use AI to develop app for monitoring daily operations - The Arkansas Democrat-Gazette**
 
-<sub><a href="digests/2026-12-30-225524.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2026-12-31-035045.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
