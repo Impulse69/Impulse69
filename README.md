@@ -112,12 +112,12 @@
 <!--START_SECTION:digest-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/latest_digest-2026--12--31--224930-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2026-12-31-224930" />
-<img src="https://img.shields.io/badge/archived_days-129-0D1117?style=for-the-badge&labelColor=0D1117" alt="129 archived days" />
+<img src="https://img.shields.io/badge/latest_digest-2027--01--01--035904-DC143C?style=for-the-badge&labelColor=0D1117" alt="Latest digest 2027-01-01-035904" />
+<img src="https://img.shields.io/badge/archived_days-130-0D1117?style=for-the-badge&labelColor=0D1117" alt="130 archived days" />
 
-**FAU launches AI+X undergraduate degrees, bringing artificial intelligence expertise to high-demand discipli…**
+**SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests - SiliconANGLE**
 
-<sub><a href="digests/2026-12-31-224930.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
+<sub><a href="digests/2027-01-01-035904.md">read today's digest</a> · <a href="digests/">browse the archive</a> · checked four times daily by GitHub Actions</sub>
 
 </div>
 <!--END_SECTION:digest-->
